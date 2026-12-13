@@ -166,3 +166,7 @@ To prevent this type of issue, the following improvements should be considered:
 The main issue identified during this investigation is not simply the use of OTP authentication, but the possibility that the same authentication credential is being trusted across two different portals.
 
 Proper isolation of authentication mechanisms is essential to ensure that access granted to one application does not unintentionally provide access to another.
+
+
+**Takes a look at this URL for a better Understanding and accessing the student report:**
+https://cpoab-01.vercel.app/
